@@ -3,7 +3,7 @@ import pandas as pd
 
 # --- Streamlit page config ---
 st.set_page_config(page_title="Friends Game Leaderboard", layout="wide")
-st.title("🎮 Friends Daily Games Leaderboard")
+st.title("🎮 Linkedin Games Leaderboard")
 
 # --- Load preprocessed leaderboard CSV ---
 try:
